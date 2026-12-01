@@ -1,85 +1,249 @@
-/* Small refinements to the site's Quarto theme. */
 :root {
-  --ryan-accent: #28536b;
-  --ryan-muted: #56616c;
-  --ryan-rule: #dde3e8;
+  --ryan-blue: #315b7d;
+  --ryan-green: #28553f;
+  --ryan-ink: #27343c;
+  --ryan-muted: #53616a;
+  --ryan-paper: #fcfcf9;
+  --ryan-header: #f1f5f1;
+  --ryan-rule: #d9e1da;
+  --ryan-serif: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background: var(--ryan-paper);
+  color: var(--ryan-ink);
+  --bs-link-color: var(--ryan-green);
+  --bs-link-hover-color: var(--ryan-blue);
+}
+
+main a:not(.btn):not(.anchorjs-link) {
+  color: var(--ryan-green);
+  text-underline-offset: 0.19em;
+}
+
+main a:not(.btn):not(.anchorjs-link):hover,
+main a:not(.btn):not(.anchorjs-link):focus-visible {
+  color: var(--ryan-blue);
+}
+
+main h1, main h2, main h3, main h4 {
+  font-family: var(--ryan-serif);
+  color: var(--ryan-blue);
+  text-wrap: balance;
+}
+
+#quarto-header .navbar {
+  background: var(--ryan-header);
+  border-bottom: 1px solid var(--ryan-rule);
+  --bs-navbar-color: var(--ryan-blue);
+  --bs-navbar-hover-color: var(--ryan-green);
+  --bs-navbar-active-color: var(--ryan-green);
+  --bs-navbar-brand-color: var(--ryan-blue);
+  --bs-navbar-brand-hover-color: var(--ryan-green);
+}
+
+#quarto-header .navbar-container {
+  max-width: 73rem;
+  margin-inline: auto;
+  padding: 0.35rem clamp(1rem, 3vw, 2rem);
+}
+
+#quarto-header .navbar-brand,
+#quarto-header .nav-link {
+  color: var(--ryan-blue);
+}
+
+#quarto-header .navbar-brand {
+  font-family: var(--ryan-serif);
+  font-size: clamp(1.42rem, 3vw, 1.82rem);
+  font-weight: 700;
+}
+
+#quarto-header .nav-link {
+  font-weight: 500;
+}
+
+#quarto-header .navbar-brand:hover,
+#quarto-header .nav-link:hover,
+#quarto-header .nav-link.active {
+  color: var(--ryan-green);
+}
+
+#quarto-header .nav-link.active .menu-text {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+  text-decoration-thickness: 1px;
+}
+
+#quarto-header .navbar-toggler {
+  border-color: var(--ryan-rule);
+}
+
+#quarto-header .navbar-toggler-icon {
+  filter: brightness(0.35);
+}
+
+#quarto-search .aa-DetachedSearchButtonIcon,
+#quarto-search .aa-SubmitIcon {
+  color: var(--ryan-blue);
+}
+
+@media (min-width: 992px) {
+  #quarto-header .navbar-collapse {
+    flex-grow: 1;
+    justify-content: flex-end;
+  }
+
+  #quarto-header .navbar-nav.me-auto,
+  #quarto-header .navbar-nav.ms-auto {
+    margin-inline: 0 !important;
+    gap: 0.75rem;
+  }
+
+  #quarto-header .navbar-collapse + .quarto-navbar-tools {
+    margin-left: 0.3rem;
+  }
+}
+
+/* Use the same page margins on Home and Math, keeping prose to a readable measure. */
+#quarto-content:has(.home-profile) main,
+#quarto-content:has(.math-page) main {
+  width: 100%;
+  max-width: min(69rem, calc(100vw - 2rem));
+  min-width: 0;
+  margin-inline: auto;
+}
+
+main:has(.home-profile) > #title-block-header,
+main:has(.math-page) > #title-block-header .description {
+  display: none;
+}
+
+.home-profile {
+  padding-top: clamp(2rem, 5vw, 4.7rem);
+  padding-bottom: 3.5rem;
 }
 
 .home-intro {
-  max-width: 50rem;
-  padding: 1.25rem 0 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 38rem) minmax(0, 1fr);
+  column-gap: clamp(2rem, 5vw, 5rem);
+  max-width: 65rem;
+  font-size: 1.13rem;
+  line-height: 1.68;
 }
 
-.eyebrow {
-  color: var(--ryan-accent);
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+.home-intro > * {
+  grid-column: 1;
 }
 
-.home-copy,
-.home-intro > p {
-  font-size: 1.12rem;
-  line-height: 1.7;
+.home-intro p {
+  margin-bottom: 0.85rem;
 }
 
-.home-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1.5rem;
-  margin-top: 1.25rem;
-}
-
-.home-links a {
-  font-weight: 600;
-}
-
-.home-links p {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  margin: 0;
+.home-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 2rem;
+  margin-top: 2.9rem;
+  max-width: 38rem;
 }
 
 .home-section {
-  max-width: 50rem;
-  margin-top: 2rem;
+  border-top: 1px solid var(--ryan-rule);
+  padding-top: 0.85rem;
+}
+
+.home-section h2 {
+  margin: 0 0 0.55rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.3rem;
+}
+
+.math-page {
+  max-width: 46rem;
+  padding-bottom: 2.5rem;
+  line-height: 1.62;
+}
+
+.math-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.65rem;
+  padding: 0.7rem 0;
+  margin: 1.4rem 0 0.5rem;
+  border-block: 1px solid var(--ryan-rule);
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.math-section-alias {
+  display: block;
+}
+
+.math-page section[id],
+.math-section-alias {
+  scroll-margin-top: 5rem;
+}
+
+.math-page h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 1rem;
+  padding-top: 0;
+  border-bottom-color: var(--ryan-rule);
+  font-size: clamp(1.55rem, 3vw, 1.9rem);
+  scroll-margin-top: 5rem;
+}
+
+.math-page section.level3 {
+  padding: 0.9rem 0 1.1rem;
+}
+
+.math-page section.level3 + section.level3 {
+  border-top: 1px solid var(--ryan-rule);
+}
+
+.math-page h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.28rem;
+  scroll-margin-top: 5rem;
 }
 
 .work-meta {
   color: var(--ryan-muted);
-  font-size: 0.94rem;
-  line-height: 1.6;
+  font-size: 0.92rem;
 }
 
 .work-meta p {
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.55rem;
+}
+
+.math-page section.level3 > p {
+  margin-bottom: 0.55rem;
+}
+
+.math-page section.level3 > p:last-child {
+  margin-bottom: 0;
 }
 
 .download-link {
-  display: inline-block;
-  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
   font-weight: 600;
 }
 
-#quarto-document-content > h2 {
-  margin-top: 2rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--ryan-rule);
-}
-
-#quarto-document-content > h3 {
-  margin-top: 1.75rem;
-}
-
 @media (max-width: 767px) {
-  .home-intro {
-    padding-top: 0.5rem;
+  .home-profile {
+    padding-top: 1.5rem;
   }
 
-  .home-copy,
-  .home-intro > p {
-    font-size: 1.03rem;
+  .home-intro {
+    display: block;
+    font-size: 1.05rem;
+  }
+
+  .home-sections {
+    grid-template-columns: 1fr;
+    margin-top: 2.1rem;
   }
 }

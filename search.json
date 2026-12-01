@@ -25,49 +25,42 @@
     "href": "math.html",
     "title": "Math",
     "section": "",
-    "text": "I am interested in the interplay between analysis and geometry, especially partial differential equations and minimal surfaces. My projects and reading also touch on geometric optimisation, probability, and complex geometry."
+    "text": "I am interested in the interplay between analysis and geometry, especially partial differential equations and minimal surfaces. I also enjoy probability and complex geometry.\n\nNotes Undergraduate Research Experience\n\n\n\n\n\n\n\nExpository paper · MIT 18.156, Harmonic Analysis · Larry Guth\n\nI explored the Fourier-analytic motivation behind the Cohn–Elkies linear-programming bound and Viazovska’s construction of the magic function for optimal sphere packing in dimension eight.\nRead the paper (PDF)\n\n\n\n\nExpository paper · MIT 18.676, Stochastic Calculus · Nike Sun\n\nI studied the relationship between Brownian hitting probabilities and capacity.\nRead the paper (PDF)\n\n\n\n\nSecond-year final group project · Imperial College London · Marie-Amélie Lawn\n\nWe studied how manifolds and group actions are related through homogeneous and symmetric spaces. Written jointly with Yiming Fu, Taoxiu Hu, Tarun Nair, and Runshi Qian.\nRead the report (PDF)\n\n\n\n\nFirst-year final project · Imperial College London · Alessio Corti\n\nI studied the construction of semidirect products and used Sylow’s theorems to classify groups of order 30.\nRead the poster (PDF)\n\n\n\n\n\n\n\n\nSummer 2026 research · Imperial College London · Marco Guaraco\n\nI studied minimal-surface theory following A Course in Minimal Surfaces. The accompanying exposition works through Simons’ rigidity theorem for stable minimal hypercones in low dimensions.\nRead the research notes (PDF)\n\n\n\n\nMSci project · Imperial College London · Marco Guaraco\n\nMy proposed project is to find a shorter proof of smoothness for stable Allen–Cahn limit interfaces in ambient dimension three. I am still refining the scope.\n\n\n\n\nSummer 2025 IROP research placement · Institute of Science Tokyo · Masaharu Tanabe\n\nI studied Miranda’s Algebraic Curves and Riemann Surfaces, with an emphasis on holomorphic maps and the Riemann–Hurwitz formula. My notes explain how local multiplicities and a lifted triangulation enter the proof.\nRead the IROP notes (PDF)\nFor shorter pieces, see the Maths posts on my blog."
   },
   {
-    "objectID": "math.html#projects-and-research-directions",
-    "href": "math.html#projects-and-research-directions",
+    "objectID": "math.html#notes",
+    "href": "math.html#notes",
     "title": "Math",
-    "section": "Projects and research directions",
-    "text": "Projects and research directions\n\nMinimal surfaces\n\nImperial summer research with Marco Guaraco · Exposition in progress\n\nDuring summer 2026, I studied minimal-surface theory with Marco Guaraco. I am developing a self-contained exposition focusing on stability, Simons’s inequality, and the rigidity of stable minimal hypercones in low dimensions.\nNotes (PDF)\n\n\nAllen–Cahn and minimal surfaces\n\nMSci project with Marco Guaraco · Proposed direction\n\nMy MSci project aims to develop a shorter proof of smoothness for stable Allen–Cahn limit interfaces in ambient dimension three. The precise scope is being refined.\n\n\nRiemann surfaces\n\nSummer 2025 reading project with Masaharu Tanabe · Institute of Science Tokyo\n\nDuring a summer research placement, I studied Riemann surfaces and their connections with complex analysis and algebraic curves, including holomorphic maps, integration, and the Riemann–Hurwitz formula.\nDownload the IROP notes (PDF)"
+    "section": "",
+    "text": "Expository paper · MIT 18.156, Harmonic Analysis · Larry Guth\n\nI explored the Fourier-analytic motivation behind the Cohn–Elkies linear-programming bound and Viazovska’s construction of the magic function for optimal sphere packing in dimension eight.\nRead the paper (PDF)\n\n\n\n\nExpository paper · MIT 18.676, Stochastic Calculus · Nike Sun\n\nI studied the relationship between Brownian hitting probabilities and capacity.\nRead the paper (PDF)\n\n\n\n\nSecond-year final group project · Imperial College London · Marie-Amélie Lawn\n\nWe studied how manifolds and group actions are related through homogeneous and symmetric spaces. Written jointly with Yiming Fu, Taoxiu Hu, Tarun Nair, and Runshi Qian.\nRead the report (PDF)\n\n\n\n\nFirst-year final project · Imperial College London · Alessio Corti\n\nI studied the construction of semidirect products and used Sylow’s theorems to classify groups of order 30.\nRead the poster (PDF)"
   },
   {
-    "objectID": "math.html#expository-writing",
-    "href": "math.html#expository-writing",
+    "objectID": "math.html#undergraduate-research-experience",
+    "href": "math.html#undergraduate-research-experience",
     "title": "Math",
-    "section": "Expository writing",
-    "text": "Expository writing\nThese pieces were written for courses and reading projects. They explain existing mathematics; the joint report is credited below.\n\nThe Sphere Packing Problem\n\nExpository paper · MIT 18.156, Harmonic Analysis · Larry Guth\n\nAn account of the linear-programming approach to sphere packing, the Cohn–Elkies bound, and the main ideas behind Viazovska’s magic function in dimension eight.\nRead the PDF\n\n\nBrownian Potential Theory\n\nExpository paper · MIT 18.676, Stochastic Calculus · Nike Sun\n\nAn introduction to Brownian hitting probabilities, Green functions, and Martin capacity, with an application to boundary regularity for the Dirichlet problem.\nRead the PDF\n\n\nGroup Actions and Homogeneous Spaces\n\nJoint second-year report · Imperial College London · Marie-Amélie Lawn\n\nA report introducing manifolds, Lie groups, and Lie algebras before exploring homogeneous and symmetric spaces. Written jointly with Yiming Fu, Taoxiu Hu, Tarun Nair, and Runshi Qian.\nRead the PDF\n\n\nSemidirect Products and Groups of Order 30\n\nFirst-year expository poster · Imperial College London · Alessio Corti\n\nA poster introducing internal and external semidirect products and applying Sylow’s theorems to classify groups of order 30.\nRead the PDF\nFor shorter mathematical explorations, visit the Maths posts on my blog."
+    "section": "",
+    "text": "Summer 2026 research · Imperial College London · Marco Guaraco\n\nI studied minimal-surface theory following A Course in Minimal Surfaces. The accompanying exposition works through Simons’ rigidity theorem for stable minimal hypercones in low dimensions.\nRead the research notes (PDF)\n\n\n\n\nMSci project · Imperial College London · Marco Guaraco\n\nMy proposed project is to find a shorter proof of smoothness for stable Allen–Cahn limit interfaces in ambient dimension three. I am still refining the scope.\n\n\n\n\nSummer 2025 IROP research placement · Institute of Science Tokyo · Masaharu Tanabe\n\nI studied Miranda’s Algebraic Curves and Riemann Surfaces, with an emphasis on holomorphic maps and the Riemann–Hurwitz formula. My notes explain how local multiplicities and a lifted triangulation enter the proof.\nRead the IROP notes (PDF)\nFor shorter pieces, see the Maths posts on my blog."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Ruiyao Zhou",
     "section": "",
-    "text": "Mathematics · Imperial College London\n\nHi! I’m Ruiyao Zhou — you can call me Ryan. I’m a final-year MSci Mathematics with Year Abroad student at Imperial College London. I spent my year abroad at MIT, from August 2025 to May 2026.\nI’m interested in the interplay between analysis, geometry, and partial differential equations, particularly questions around minimal surfaces. My mathematical interests also include probability.\n\nExplore my mathematics Read the blog"
+    "text": "Hi! I’m Ruiyao Zhou — you can call me Ryan. I’m a final-year MSci Mathematics with Year Abroad student at Imperial College London. I spent my year abroad at MIT, from August 2025 to May 2026.\nI’m interested in the interplay between analysis, geometry, and partial differential equations, particularly questions around minimal surfaces. My mathematical interests also include probability.\nYou can reach me at rz1323@ic.ac.uk.\n\n\n\n\nMy Math page brings together course notes, expository writing, and work from my undergraduate research placements.\n\n\n\nOn my blog, I write about mathematical ideas, reading, and life beyond mathematics."
   },
   {
     "objectID": "index.html#mathematics",
     "href": "index.html#mathematics",
     "title": "Ruiyao Zhou",
-    "section": "Mathematics",
-    "text": "Mathematics\nThe Math page brings together my research interests, current projects, and expository writing. Notes include short introductions and direct links to PDFs, with browser-readable articles to follow as the collection grows."
+    "section": "",
+    "text": "My Math page brings together course notes, expository writing, and work from my undergraduate research placements."
   },
   {
     "objectID": "index.html#writing-and-beyond",
     "href": "index.html#writing-and-beyond",
     "title": "Ruiyao Zhou",
-    "section": "Writing and beyond",
-    "text": "Writing and beyond\nThe Blog is a place for mathematical ideas, reading notes, and writing about life beyond mathematics. It currently contains two example posts to demonstrate the format."
-  },
-  {
-    "objectID": "index.html#get-in-touch",
-    "href": "index.html#get-in-touch",
-    "title": "Ruiyao Zhou",
-    "section": "Get in touch",
-    "text": "Get in touch\nYou can reach me at rz1323@ic.ac.uk."
+    "section": "",
+    "text": "On my blog, I write about mathematical ideas, reading, and life beyond mathematics."
   },
   {
     "objectID": "blog.html",
