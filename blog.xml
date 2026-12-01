@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Ruiyao Zhou</title>
+<link>https://ruiyaozhou.github.io/ryan-website/blog.html</link>
+<atom:link href="https://ruiyaozhou.github.io/ryan-website/blog.xml" rel="self" type="application/rss+xml"/>
+<description>Mathematical ideas and writing about life beyond mathematics.</description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Fri, 02 Oct 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>example 1</title>
+  <dc:creator>Ruiyao Zhou</dc:creator>
+  <link>https://ruiyaozhou.github.io/ryan-website/posts/example-1/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>This is an <strong>example post</strong> showing how mathematical writing can appear directly in the browser.</p>
+<section id="a-simple-equation" class="level2">
+<h2 class="anchored" data-anchor-id="a-simple-equation">A simple equation</h2>
+<p>For a real-valued differentiable function <img src="https://latex.codecogs.com/png.latex?f">, the fundamental theorem of calculus relates its derivative to its change over an interval:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cint_a%5Eb%20f'(x)%5C,%5Cmathrm%7Bd%7Dx%20=%20f(b)-f(a),%0A"></p>
+<p>provided <img src="https://latex.codecogs.com/png.latex?f'"> is continuous on <img src="https://latex.codecogs.com/png.latex?%5Ba,b%5D">. The integral adds up the local rate of change, giving the total change between the endpoints.</p>
+<p>For instance, with <img src="https://latex.codecogs.com/png.latex?f(x)=x%5E2">, we obtain</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cint_0%5E1%202x%5C,%5Cmathrm%7Bd%7Dx%20=%201.%0A"></p>
+<p>Future posts can use this format for reading notes, examples, and longer mathematical explanations.</p>
+<p><a href="../../blog.html">Back to the blog</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>Maths</category>
+  <guid>https://ruiyaozhou.github.io/ryan-website/posts/example-1/</guid>
+  <pubDate>Fri, 02 Oct 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>example 2</title>
+  <dc:creator>Ruiyao Zhou</dc:creator>
+  <link>https://ruiyaozhou.github.io/ryan-website/posts/example-2/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>This is an <strong>example post</strong> for writing beyond mathematics.</p>
+<section id="a-place-for-shorter-pieces" class="level2">
+<h2 class="anchored" data-anchor-id="a-place-for-shorter-pieces">A place for shorter pieces</h2>
+<p>A post in this category might be a reflection, a note on something interesting, or an account of an experience. It can be a few paragraphs or a longer essay, with photographs and links where useful.</p>
+<p>This sample demonstrates the layout and does not describe a personal experience.</p>
+<p><a href="../../blog.html">Back to the blog</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>Life</category>
+  <guid>https://ruiyaozhou.github.io/ryan-website/posts/example-2/</guid>
+  <pubDate>Fri, 02 Oct 2026 23:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

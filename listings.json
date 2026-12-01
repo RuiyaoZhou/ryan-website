@@ -1,0 +1,9 @@
+[
+  {
+    "listing": "/blog.html",
+    "items": [
+      "/posts/example-1/index.html",
+      "/posts/example-2/index.html"
+    ]
+  }
+]
