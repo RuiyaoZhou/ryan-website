@@ -77,6 +77,25 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<style>
+.math-page .research-feature {
+  margin: 0.3rem 0 1.5rem;
+  padding: 0.9rem clamp(0.85rem, 3vw, 1.35rem);
+  border-inline-start: 3px solid var(--ryan-green);
+  background: var(--ryan-header);
+}
+.math-page .research-feature h2 {
+  margin: 0 0 0.35rem;
+  border: 0;
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+}
+.math-page .research-feature p {
+  margin: 0 0 0.65rem;
+}
+.math-page .research-feature p:last-child {
+  margin-bottom: 0;
+}
+</style>
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -155,6 +174,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="math-page">
+<section id="featured-preprint" class="research-feature" aria-labelledby="featured-preprint-title">
+<h2 id="featured-preprint-title">Iso-Riemannian Newton’s Method</h2>
+<p class="work-meta">Ruiyao Zhou, Willem Diepeveen, and Melanie Weber</p>
+<p>We developed a Newton method for optimisation on learned manifolds and proved local quadratic convergence under suitable assumptions. We tested the method on synthetic problems and MNIST denoising.</p>
+<p><a class="download-link" href="https://github.com/RuiyaoZhou/Iso-Riemannian-Newton-Manuscript/blob/main/manuscript.pdf">Read the preprint (PDF)</a></p>
+</section>
 <p>I am interested in the interplay between analysis and geometry, especially partial differential equations and minimal surfaces. I also enjoy probability and complex geometry.</p>
 <nav class="math-sections" aria-label="Math sections">
 <a href="#notes">Notes</a> <a href="#undergraduate-research-experience">Undergraduate Research Experience</a>
